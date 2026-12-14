@@ -7,4 +7,4 @@
 
 - 🏛 I’m currently a Ph.D. student at [Fudan University (FDU)](https://fudan.edu.cn/en/).
 - 📚 My research interests include **Generative AI**, **Video Generation**, and **Diffusion Models**.
-- 📫 You can reach me at: chunyu.li.2000@gmail.com.
+- 📫 You can reach me at: chunyu.li.2000@gmail.com or 26113050276@m.fudan.edu.cn.
