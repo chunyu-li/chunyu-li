@@ -1,5 +1,3 @@
-<p><img src="profile-banner.svg" width="100%" alt="Chunyu Li"></p>
-
 <h1>Hi there 👋, I'm Chunyu Li<br/>
 <a href="https://github.com/chunyu-li"><img src="https://img.shields.io/badge/-Homepage-critical?style=plastic&logo=homeadvisor&logoColor=white" height="20px" alt="Homepage"></a>
 <a href="https://scholar.google.com/citations?user=lUT11_AAAAAJ&hl=en"><img src="https://img.shields.io/badge/-Google%20Scholar-4385FE.svg?style=plastic&logo=google-scholar&logoColor=white" alt="Google Scholar" height="20px"></a>
